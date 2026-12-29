@@ -4,7 +4,7 @@ const portfolioData = {
   roles: ["Graphic Designer", "Video Editor", "Website Developer"],
   tagline: "I design brands, edit videos and build websites for small businesses.",
   profileImage: "images/profile.jpg",
-  about: "Write a few lines about yourself, your experience and the work you enjoy.",
+   about: "I’m a creative professional working in graphic design, video editing and website development. I help businesses and creators look good online, from logos and social media posts to engaging videos and responsive websites. I focus on clean design, clear communication and timely delivery, and I enjoy turning a client’s idea into work they’re proud to share.",
 
   info: {
     City: "Lahore, Pakistan",
